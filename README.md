@@ -1,15 +1,15 @@
 # TDA Introduction Doc
 
 
-This is Joseph Phillips’ document for working through “Introduction to
-the R package TDA.”
+This is Joseph Phillips’ document for working through [“Introduction to
+the R package TDA”](https://arxiv.org/abs/1411.1830).
 
 ## Distance Functions and Density Estimators
 
 Setting up the distance functions and density estimators via the
 tutorial. This generates 400 points from the unit circle and runs the
-distance function, distance-to-a-measure, k-Nearest-Neighbor density
-estimator, Gaussian Kernel Density Estimator, and Kernel distance
+distance function, distance-to-a-measure, k-nearest-neighbor density
+estimator, gaussian kernel density estimator, and kernel distance
 estimator on those points.
 
 ``` r
@@ -53,8 +53,8 @@ plotSurfaces(circle, Xseq, Yseq)
 style="width:100.0%" />
 
 We see that the distance function (distance) and distance-to-a-measure
-(DTM) are the lowest on the circle, while the k-Nearest-Neighbor density
-estimator (kNN) and Gaussian Kernel Density Estimator (KDE) are the
+(DTM) are the lowest on the circle, while the k-nearest-neighbor density
+estimator (kNN) and gaussian kernel density estimator (KDE) are the
 largest at the circle.
 
 Now, I want to uniformly sample the sine function to see how the
