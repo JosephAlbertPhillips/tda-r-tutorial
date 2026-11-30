@@ -57,3 +57,5 @@ src/*.dll
 # quarto
 .quarto/
 *_cache/
+README.html
+README_files/libs/
